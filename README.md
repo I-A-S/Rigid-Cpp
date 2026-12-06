@@ -15,4 +15,4 @@ Find the **manifesto** at [rigid-cpp.md](https://github.com/I-A-S/Rigid-Cpp/blob
 
 Find the **reference implementation** at [Auxid](https://github.com/I-A-S/Auxid)
 
-Last Updated: **30th May 2026**
+Original manifesto and benchmark results are preserved at [archive-original-manifesto](https://github.com/I-A-S/Rigid-Cpp/tree/archive-original-manifesto) branch.
